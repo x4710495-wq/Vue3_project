@@ -1,0 +1,1 @@
+import{i as s,j as t,k as i,l as p}from"./homeTip-BPmJ4ujr.js";async function m(a={}){const e=await s({page:a.page??1,pageSize:a.pageSize??20});return{total:e.total,rows:e.rows.map(o=>t(o))}}async function n(a){const e=await i(Number(a));return p(e)}export{m as a,n as l};

@@ -1,0 +1,1 @@
+import{O as e,j as a}from"./http-CPcZvU3l.js";function o(i){if(!i)return"";const t=String(i).trim();if(!t)return"";if(/^(https?:|data:|blob:)/i.test(t))return t;let r=t.startsWith("/")?t:`/${t}`;const s=e?`/${e}`:"";return s&&r.startsWith("/uploads/")&&!r.startsWith(`${s}/`)&&(r=`${s}${r}`),`${a}${r}`}export{o as r};

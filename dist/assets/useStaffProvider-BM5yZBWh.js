@@ -1,0 +1,1 @@
+import{x as e}from"./index-C_sRfYu8.js";import{s as i,g as o}from"./authServer-Dxp4rrAQ.js";import{d as s,g as t,e as n}from"./serviceProvidersStore-CEdSuD-B.js";function u(){i.value,s.value;const r=e();return!r||r.role!=="staff"?null:r.useApi?o():r.providerId?t(r.providerId):n(r.username)}export{u as g};
